@@ -9,3 +9,4 @@ As we can see, at the lowest level of the application, there is the SQLite datab
 
 ## Detailed Class Design (UML Diagram)
 
+![UML Diagram](https://lh4.googleusercontent.com/K7TNn8c2qzq7VvplrBIIDrO67VsJQPd0OBoYhJuFeayacHCxRZak0Z6PhUPrRcWEMCj88z6ff0y5l9Y=w1920-h950-rw)
