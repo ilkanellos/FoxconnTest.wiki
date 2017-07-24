@@ -4,3 +4,4 @@
 2. [Logical View](https://github.com/ilkanellos/FoxconnTest/wiki/Logical-View)
 3. [System requirements and specifications](https://github.com/ilkanellos/FoxconnTest/wiki/System-requirements-and-specifications)
 4. [Installation Guide](https://github.com/ilkanellos/FoxconnTest/wiki/Installation-guide)
+5. [Application Walkthrough](https://github.com/ilkanellos/FoxconnTest/wiki/Application-Walkthrough)
