@@ -11,7 +11,7 @@ As was previously stated, the application's purpose is pretty much straightforwa
 
 The first view that the user faces when running the application is the "Index" view, where by default all the SQLite database's entries are listed in the form of an html table. From here, the user can select the page's links to navigate to the rest of the application's functionalities. 
 
-![Index view](http://imgur.com/ZLNtfcA)
+![Index view](http://i.imgur.com/ZLNtfcA.png)
 
 
 ### Create new entry
