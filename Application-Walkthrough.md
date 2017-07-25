@@ -18,38 +18,38 @@ The first view that the user faces when running the application is the "Index" v
 
 The "Create" view can be accessed by the "Create New" link found in the upper left corner of the Index page. This view is used to create a new Employee record that will be added to the "FoxconnTest.db" database. All the user has to do is fill in the forms containing the Employee's information and click the "Create" button.
 
-![Creation of a new Employee record](https://lh3.googleusercontent.com/1aBuYzTmyny3IBxeURDqYqveCjy--EeGH5Gu7F316GSA3fOkfSiVk0vjHUUN0a5-VebLcxZs9tmXUWEf9vwWbHKJ8Pmny2TQlWkdLpWsDAP-L9F59vHuzLASOj-ogadZLFUF7opqvb2g-YC8xV49uWVyMqAaLjO0qSKGZf9Nn1mN-Ydb320fpuFGR3oT7BkwAkezSWKPYG3jez75wWrHD18W0MaBglEW8DA_L3olEmrxOzsYL7c8s89gok6NCPFQxXKjctHEQGdM7Rsj_VBylhAZXe9N8bbKnDoeIIGdtwmI0G_kFqoe6IE9_dysBUMmHD2K_3ykT6mAMNFe7TC5xrxMln9hmwLXr7ME7rsLxnTx-vRNp5WSegio_mepmftNgALomcC-zWOCyVMwVvqwmPeUHVWcEpQeSrxu-e3WLXIxClkiCPUESqVT9CKISl_LgzT75GhAitLb9RLfLV2mSMmLtXcEVuTbyjntq1u8rBm6EmzTwbwFKiGQFl6K8Z7owx2QEiOlqVhiRvM2cV5IHCADUNXhMzhL2UNkL5QEE2bhUqIUlFTNUtKcEfW1Xw4VvwVzWWADJkkJO7b8ngRknFaKYfgJnBgisbhli7FakhkG_bIH1-QM08iZ=w706-h554-no)
+![Creation of a new Employee record](http://i.imgur.com/aoYr0EK.png)
 
 If everything works correctly, our new Employee should now show up in the list of the Index view.
 
-![Our user was created successfully](https://lh3.googleusercontent.com/yoIGkqzD36D39fOlFL-fgmt2BIhfhbSpN7j0bXTh2SFHdaICuuiipJUTxqhe6V4RBwzp7egE-3PA0HMBFx3N_QuoOyOeY_GC1a8IOldtZQ7c1ZkXjUVUU9yxdim8TsduflcTByXt3TuwnM_FpefRL9BOZF2YgtljXlrtkmxrc2RScjnt2Wdyobo_K96REwf6qMXoGDOYqf7kN4ljrRI_sQSLRU4hJ_7lPtfSpRUA2Iq5WK1fNu4S0QZyx4mT6k-SHkacg3DlTNAtkpl1WEM4hqIQtqYpQ88Y0sr6Pb6YIaHgBSQPxe3oNTpqM4SD3Q7PT51ePt8b8c0L_Svz-qKUxB3e3_sEU_0Q5eCkRssxz237RdsHuwEFAl-qMma16RwEypf1gaTtZDskelZmFZmasidkCxGCBi0MKzy84IKfrqCIkkpN8Dx5lLj7TR979YkAeuqsqztl3NK5tYX3moekBcsJifRIrv4H4fV7lgspxoEHATHB8xuGm6nlYsajMztGsEBakUTEnmUMgcRwgYnKuT6twMlnadbTFghtQae6aW2auqgxO84pf9fmvQsm5Ud9EEujLJfWNReSNfXKXBknDVsyMJRpZQ0JkShVJczGyH0Xl3LWLsUMk43Z=w1232-h541-no)
+![Our user was created successfully](http://i.imgur.com/3TV9euJ.png)
 
 ### Details View
 
 The "Details View" as the word suggests, focuses on the data of the selected Employee and shows them in a new browser window. For convenience reasons, an "Edit" link was added in the details page, so that the shown data can be manipulated directly without having to go back to the index view.
 
-![The details view of the newly created Employee](https://lh3.googleusercontent.com/mcq6ZBbrp6zwB_fxCIFM8Z15rVAoHfuwR_LbTfHUxsCtmU3s9KKVSKfJM9V4YlDn09gdVOZEkD1imxrnKwFF3x5oqpHaf3oZSSHFVSF-bGKDWrWCa7iOcxnCsIyqiTosit0b0-yyEKCLkyFugC0Ce8d_OEXLYNKjZm5kWGxuHEFx4EIfJh96_WOKN-zxHZO1IaQ7bXTipJfmtTq90jTutm8RSBI-1IZ9fn89cVVAhycejbyR3-pKT5_yOeiefRlBW5GqSqaQs9d9HVKbG3l_97kj5Mq3G97LGx1Ai7LwNrchV4R4cc5amsLsXHhRH_4goWNhggnIy_fRaNdUcWEdGrqln-E0t8ve6XmdYI4rF4q0HzEeyUZawf3d33BKTed7ibbfpUoRPkPU-q9OIp2CNvWUQPu03_u7e39aJ0ZPjJd4sQMFR7lqZGVlNN8Qd7R5TujPuPqcOUAKjQA4A3GvEl3XU6-WX8TMB8g9Hqr_RIVUrwCrFMlFB7jZmclY7aKXDkTNtxodp8KmW0iIBe4B3wkekW7_UeWkwqrudoN3BcIDc72i91IRvMLlpbDbdcIQfI_hZ0aDrwSA6svzLCY6ykD5gyqw0F_QW3p6C7Ae3r8ukpscehVdFSkU=w701-h417-no)
+![The details view of the newly created Employee](http://i.imgur.com/w665eDX.png)
 
 ### Edit View
 
 The "Edit View" is the place where the application's user can edit the data of a selected object and commit the changes by clicking the "Save button". 
 
-![Edit View ](https://lh3.googleusercontent.com/mFMGyzlndnNVmYG_BwQtsKHcTe6XWKP753oE1ui37zbw02j84G74aAqqiqWJiuVuiZnK1gMgl_pvncbvjPA_u39gBm06SY-mMkhtOHN1egZh6kAZbOhjU-5_4pufC2sFqLJbexSh0kqoU79Qm1EIFiLCBC6Fhjz6poieQK_lvbnQFSjVhjIkWlWlyPP4sPiaTvC3YDDbzQ9XW1bl9KnUMYr4MQzPuy0FRDjOHGepQ1rKsZkx-bESMA-8JevRgKpL4L2hpn8KSGsM1cGHaIntYItro0eIGzbDbnU_kb_lUlppTlw-4Y231MCz9Jt6XAkwf38uL17FBJ0aPDvnhOjeL2-z60JSuDUowv-vfG0ih4r9kOHCzpqDQegJFC3dtOXU4SbaD5-i--FUMZjh-GuBVo7j7xAU2p3CJUDtXf9LMaDK8EvqYJN_v04uEZl1Frk_zaG1m6hiulBh7D2TCctzevsHQI-FRrW7Re7Rv9Vd9on1aHYfq6USJR2hEG2DY30LQtNSLnUtgHyQ62f9uasrRwqedm0vsUOOy1ofnFUePY802uIsPO1EWrHscEoeEpwWpanwA2ux6pxhHk1zDJg2E27xWBG4L7HiZAoXW2TT9nornzKZx7lRWQtw=w812-h547-no)
+![Edit View ](http://i.imgur.com/tCRG8Yu.png)
 
 For example, if I edit the email address to "somethingelse@test.com" and save it, the new data will be shown in the index view.
 
-![Edited Employee's data](https://lh3.googleusercontent.com/-tv3AdIx0_8G42TbTES_P4HmjVvEL1ONH04evZtAyRyYdvark1QG2MxMnx_pf6eSh5xyyYhzatCP6DQdAcp11G1HsHocRMstZL9vQVj1LIFVmXVET1W9FHvtCpM5VJTV3H0JSZ9GFy-v4j3jO_XWCTd0U99pmzY_RXsiyDg6MkyebySdfHWiZRaMJMzXgOncUTztXsi8yhxX_Pp_UPb8vif2-CW_V2HCTYeXgXb17O1picheEeFiSYsYQjSGeztRakoywM8OuFDmkFcwf2CTfdi2jJyjah4Bqs-Vj9gBFYBBvkD-hxG3_ppYu3L4iaK-rMAV_zFn9BTsFFbANQDgRFmQXBzPEgzynJjMylgaMAbwhPRLv-soKLuqhODkxZAq2vrq19fDzGHidnemlpmEHTpOHBYYRCYt3ijZQ_W5y_HdVrPGTsztFKnAkij03uGpspm2inxcaVHnU9mNn0c-dHHVpqX5A-ejEemOSa7W485N-6lIO77a_FNzLd9EBhN6FKrdX1bXFaX5pbjrMvTWuxgguRNUgyyy7p9mQBmKzddIN2njPtaN-9aaWx8TKBciwInzia_7LvW7b84X9V3kOkDhcsDOmYpTqL7JfMzPXmjmp-kiB2m4BF3Z=w1271-h531-no)
+![Edited Employee's data](http://i.imgur.com/EKE8NUm.png)
 
 
 ### Delete View
 
 In case the user wants to delete a certain record, it is possible to do so, through the Delete View. The object is selected based on its' "employee_id" attribute and after receiving the user's confirmation (click of delete button), the selected record is erased from the database.
 
-![Delete view, confirmation prompt](https://lh3.googleusercontent.com/xySGgRAab9NCKub3efSYBIwwzR9JYRipKThndzTefN9eHWgUapdwzBBwm1JIEffrGv5MJCVu2tQx2lA5Cnj7qNB_ml9L6V-WjX7dgg_jYz9Sb0QWINn66n-DMFqQqeyEpzUCaGY_c4p6J9u2JhsiewtEkNwYpusr8uSzXUgWY_DNWGbPAQPjaRTQhD91Crr4LpLV1vtrbaZ34MZcpZ9AbmykcVtBcU1D5sDc5HfrbIDzWFx7sUxtDYuVLqjOvOUnpGrEm-95XnLMFdUjPFTwGPK7jbMxjI_wBdIe9oyEh6OwuoIVb8eSJLkur4QEr5OWfpFJHLQp5_B_ZjhCHKDOBbSunX8d3yLvh7l3fevCw5Rm7MrsICVUSrlSv_ti1JqymSDDYozcGxaA5zLdF3ejjXMgWLgK3vIK5WzUz3FRjCwK0cRGyu7CZSRT86seCY2G2KD4NwploxJ2X3GvKUPCAFKHu718ROEDsv_0thPfuq86JOXlGURzy1LTlziKF0XrMYQa-b28dW5C9lpkA9_guAIMLWRlCZ6FM_frMu4dJfcts9ajUCFdD5EfVqweE7kXGDR6siJbekcWW4wywt7kEoAwoz15Cto7CAqBVZFsQpKA1XvtS27toG9O=w687-h474-no) 
+![Delete view, confirmation prompt](http://i.imgur.com/g4gP7W7.png) 
 
 After the user clicks "Delete" the record should no more show on our index list.
 
-![Deleted succesfully](https://lh3.googleusercontent.com/_dbH5IxaWSCB7dn5Hr5bfj7bFs0udOR0-LMjN8_AXRA7sX1hXI75HuU5Q2ycqNGtnJGeh9rKHM3xxWfUY7Y7CJQqZF6JHyfI35VRorJ5stgHX5kgIjsXZSGbGCnTTeampx47scylcgVTjGLvSC6EIOUYDxp8IbTPVe7XAp4luiLAXvYCPszMXBJCd_HD0GXPyNj_Xkyr1xKRZIdjnhHX6AlapZMOSF52JtlxlPJe9WG_lKeHm9IGOwAyd-DlDk84w4QnWHtEakNZNgN2wdHI-9IM8WkbTH6NCD6shoUiQyxTTwQ4vBMaGuKaYD0S55XJs6y7uVz2o6iDdSl6KRyFaU1rm2UQ3G-SeiBt8TlTTRV2Fq6FlrYgqWfOqaFcCWQy6v-EotdvO4mcykMbeWDfo33z720w5WE5evPQWdReAfQaAJbwWxDpsuozDXmzE2v-pFqeUL8N060VySe0cz3lPZVR53x74ek-Y4-MEwJ2qLibRlQqcaT7-Xd1m0I2qXCTSRwc714qDyLt90JkYAtHlq0ZXtItXfhcF8rDaE7Mh9FbBz5YIAu7_9Mopu5cVQaD3IFj461tiLTXA2LuRtTFHadWk0Vr4ZvuDAdG7nOV7o3YsgPNBGnkmUOu=w1246-h491-no)
+![Deleted succesfully](http://i.imgur.com/ZLNtfcA.png)
 
 
 ## Possible HTTP routes
@@ -57,4 +57,4 @@ After the user clicks "Delete" the record should no more show on our index list.
 Apart from the GUI provided by the application, all functionality can be achieved through the browser's http routes too. Here I will list all the possible http routes and their function. To make the example easier I will use the IP 192.168.1.8:8092 as the server (and the port) we want to connect to.
 
 
-![FoxconnTest Http routes](https://lh3.googleusercontent.com/QEatnRpMXDNM4DMlgHbnoss4ahalnZWQbHS_qaGxQ6pkk0-ppQAOlVoLVsZqi-hFTeHHdEq9E-JYSCB2pMhpRT9ike3swgO7KDYRFUze_gjmq8CPCfYgCAhppugAhXfOLiAo8sO6XtXqe9oYXlJcXu_aGvhykQW6w0kjEihv2fdzZFmVw7TpMlS3R-72kI1uNMJ0bvsT6XuQ_S0C4r52ANtj6BA1CnuMVEafko9gXhb3w0XD2dsHb9HMy8qit2dLQi0B0i94avBsEz_n9uinlLrr1ryQGxV3w5mx_xKa2xBM26XEuLNw_lrOgkFEcNIV-V7tmBX6v6LsBMZJT_lbQaPAkfobgdJ6o8WmlmOHh1dDTV1JgoIv1ZggkkeoNMZKWlNDiZEbGbp7rjqqxC0rIfPkb4R_KRYxsiZqfIbQniJq_vntRUIw51WHDC0vO8T1qafm5HtlGK_4ZHyZYE7J7V_GvLN1zkCgNv1oqUZ0WXWN1Ur270aYOq1nfop0rQAiY0O3uoPxQfF_cgw7y9L6-h_8qF-kJpjeWn3JU0pPf0i3sjORx4XhrEDj7Y2EK-dgMtVVZCmhosgUzB_u5FQ-VQX-r4-JyBmMgDP59UMQzXH7rEJq4QlMIw3P=w661-h471-no)
+![FoxconnTest Http routes](http://i.imgur.com/H2Gkpai.jpg)
